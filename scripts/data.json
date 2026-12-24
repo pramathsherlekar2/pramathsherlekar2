@@ -1,11 +1,12 @@
 {
- "commits": 119,
+ "commits": 121,
  "prs": 35,
  "repos": 11,
  "streak": 5,
  "languages": [
+  "Python",
   "TypeScript",
-  "Python"
+  "JavaScript"
  ],
  "log": [
   [
@@ -22,7 +23,7 @@
   ],
   [
    "Unprocrastinate",
-   "fix(push): declare push secrets in .env.example so AI Studio passes them to the live app"
+   "fix(push): declare push secrets in .env.example so AI Studio passes t…"
   ],
   [
    "Unprocrastinate",
