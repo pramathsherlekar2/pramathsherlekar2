@@ -1,0 +1,60 @@
+{
+ "commits": 119,
+ "prs": 35,
+ "repos": 11,
+ "streak": 5,
+ "languages": [
+  "TypeScript",
+  "Python"
+ ],
+ "log": [
+  [
+   "Unprocrastinate",
+   "fix(pets): stop the unlock / recruit window reshuffling every second"
+  ],
+  [
+   "Unprocrastinate",
+   "feat(pets): 20 original study heroes as study companions"
+  ],
+  [
+   "Unprocrastinate",
+   "fix(push): default PUSH_BOT_EMAIL to the address in firestore.rules"
+  ],
+  [
+   "Unprocrastinate",
+   "fix(push): declare push secrets in .env.example so AI Studio passes them to the live app"
+  ],
+  [
+   "Unprocrastinate",
+   "feat(study lab): syllabus checklist"
+  ],
+  [
+   "Unprocrastinate",
+   "feat: give the to-do list its own page"
+  ],
+  [
+   "reposentinel",
+   "Update README with all features and sample results"
+  ],
+  [
+   "reposentinel",
+   "Make fix steps concrete with commands and a done check"
+  ],
+  [
+   "reposentinel",
+   "Update DEVLOG with bug fixes, new features and results"
+  ],
+  [
+   "reposentinel",
+   "Fix compare view and fix commands, add what-if score and report download"
+  ],
+  [
+   "reposentinel",
+   "Polish dashboard styles"
+  ],
+  [
+   "reposentinel",
+   "Show verdict, steps, secret guide and fix commands on dashboard"
+  ]
+ ]
+}
